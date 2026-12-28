@@ -455,6 +455,8 @@ nav.footer-nav {
   border-radius: 8px;
 }
 
+.payment-card .btn { margin-bottom: 0.75rem; }
+
 .payment-card .payment-note {
   font-size: 0.85rem;
   color: var(--gray);
